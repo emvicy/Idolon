@@ -58,7 +58,7 @@ class Index extends \Idolon
     {
         if (false === file_exists($this->_sCachePath) || false === is_dir($this->_sCachePath))
         {
-            return (boolean) mkdir($this->_sCachePath);
+            return (bool) mkdir($this->_sCachePath);
         }
 
         return true;

@@ -1,14 +1,25 @@
 # Changelog
 
-- All notable changes to this project will be documented in this file.
-- The format is based on [Keep a Changelog](https://keepachangelog.com/de/1.0.0/)
-- This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
----
-
 **added**
-**changed**    
+**changed** 
 **deprecated**
 **removed**  
 **fixed**  
 **security**
+
+------------------------------------------------------------------------------------------------------------------------
+
+## [Released]
+
+### [1.0.1] - 2026-12-01, https://github.com/emvicy/Idolon/releases/tag/1.0.1
+
+**changed**
+
+- `"gueff/idolon` from `1.1.2` to `1.1.3`
+
+---
+
+
+### [1.0] - 2026-04-04, https://github.com/emvicy/Idolon/releases/tag/1.0
+
+- first Release

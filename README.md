@@ -1,6 +1,9 @@
 # Idolon 
 
-an image Server module for Emvicy2 (2.x) PHP Framework: https://github.com/emvicy/Emvicy/tree/2.x   
+an image Server module for Emvicy PHP Framework: 
+- Emvicy3: https://github.com/emvicy/Emvicy/tree/3.x ✔
+- Emvicy2: https://github.com/emvicy/Emvicy/tree/2.x ✔
+
 Image Variation Requests become very easy.
 
 🛈 This module makes use of https://github.com/gueff/idolon .
